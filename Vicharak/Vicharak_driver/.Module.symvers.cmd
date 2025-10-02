@@ -1,0 +1,1 @@
+savedcmd_/home/kaal/Desktop/Vicharak_driver/Module.symvers :=  scripts/mod/modpost -M -m       -o /home/kaal/Desktop/Vicharak_driver/Module.symvers -n -T /home/kaal/Desktop/Vicharak_driver/modules.order -i Module.symvers -e 

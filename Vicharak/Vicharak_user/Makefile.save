@@ -1,0 +1,16 @@
+
+CFLAGS=-Wall
+
+all: configurator filler reader
+
+configurator: configurator.c
+	$(CC) $(CFLAGS) configurator.c -o configurator
+
+filler: filler.c
+	$(CC) $(CFLAGS) filler.c -o filler
+
+reader: reader.c
+	$(CC) $(CFLAGS) reader.c -o reader
+
+clean:
+	rm -f configurator filler reader

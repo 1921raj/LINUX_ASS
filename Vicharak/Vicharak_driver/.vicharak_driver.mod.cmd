@@ -1,0 +1,1 @@
+savedcmd_/home/kaal/Desktop/Vicharak_driver/vicharak_driver.mod := printf '%s\n'   vicharak_driver.o | awk '!x[$$0]++ { print("/home/kaal/Desktop/Vicharak_driver/"$$0) }' > /home/kaal/Desktop/Vicharak_driver/vicharak_driver.mod

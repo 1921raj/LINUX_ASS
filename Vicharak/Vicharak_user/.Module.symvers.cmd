@@ -1,0 +1,1 @@
+savedcmd_/home/kaal/Desktop/VIcharak_user/Module.symvers :=  scripts/mod/modpost -M -m       -o /home/kaal/Desktop/VIcharak_user/Module.symvers -T /home/kaal/Desktop/VIcharak_user/modules.order -i Module.symvers -e 
